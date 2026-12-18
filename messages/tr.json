@@ -170,7 +170,7 @@
       "description": "Agent Assist verilerinizi nasıl işler. Yerel snippet depolama, analitik yok ve üçüncü taraflara veri satışı yok."
     },
     "title": "Gizlilik Politikası",
-    "lastUpdated": "Son güncelleme: 7 Haziran 2026",
+    "lastUpdated": "Son güncelleme: 18 Aralık 2026",
     "intro": "Agent Assist, yazarken metin snippet'lerini genişleten bir tarayıcı uzantısıdır. Yerel öncelikli olarak tasarlandı: kısayollarınız cihazınızda kalır ve verilerinizi alan sunucular çalıştırmıyoruz.",
     "sections": {
       "overview": {
@@ -211,7 +211,8 @@
         "title": "Üçüncü taraflar",
         "paragraphs": [
           "Verilerinizi reklamverenlere, veri simsarlarına veya diğer üçüncü taraflara satmıyor, kiralamıyor veya paylaşmıyoruz.",
-          "Tek dış hizmetler, tarayıcı sağlayıcınızın sundukları (örneğin etkinleştirdiyseniz Chrome Sync) ve dağıtım ile güncellemeler için Chrome Web Store'dur."
+          "Tek dış hizmetler, tarayıcı sağlayıcınızın sundukları (örneğin etkinleştirdiyseniz Chrome Sync), dağıtım ve güncellemeler için Chrome Web Store ve yapıştırdığınız bir bağlantıdan e-tablo içe aktardığınızda Google Sheets'tir.",
+          "Bu içe aktarma, e-tabloyu Google'dan cihazınıza indirir ve diğer kısayollarla birlikte yerel olarak saklar. Bir kopyasını almayız ve mevcut kısayollarınızı Google'a göndermeyiz."
         ]
       },
       "chromeSync": {

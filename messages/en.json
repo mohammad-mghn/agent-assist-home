@@ -170,7 +170,7 @@
       "description": "How Agent Assist handles your data. Local-first snippet storage, no analytics, and no data sold to third parties."
     },
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: June 7, 2026",
+    "lastUpdated": "Last updated: December 18, 2026",
     "intro": "Agent Assist is a browser extension that expands text snippets while you type. We built it to be local-first: your shortcuts stay on your device, and we do not run servers that receive your data.",
     "sections": {
       "overview": {
@@ -211,7 +211,8 @@
         "title": "Third parties",
         "paragraphs": [
           "We do not sell, rent, or share your data with advertisers, data brokers, or other third parties.",
-          "The only external services involved are those provided by your browser vendor (for example, Chrome Sync if you enable it) and the Chrome Web Store for distribution and updates."
+          "The only external services involved are those provided by your browser vendor (for example, Chrome Sync if you enable it), the Chrome Web Store for distribution and updates, and Google Sheets when you import a spreadsheet from a link you paste.",
+          "That import downloads the spreadsheet from Google onto your device. The contents are stored locally with your other shortcuts. We do not receive a copy, and we do not send your existing shortcuts to Google."
         ]
       },
       "chromeSync": {
